@@ -22,9 +22,9 @@ Esta es la Wiki del Theremín-MIDI lugar donde podrás revisar los siguientes í
 
 * Diseño o adaptación del case (caja contenedora del proyecto)
 
-* Diseño corte 3d o corte láser
+  > Diseño corte 3d o corte láser
 
-* Imágenes de evidencias de implementación
+  > Imágenes de evidencias de implementación
 
 * Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 
