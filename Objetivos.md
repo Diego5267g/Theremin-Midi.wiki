@@ -1,0 +1,1 @@
+El proyecto Theremín MIDI tiene como objetivo crear un Theremín que cualquiera pueda hacer en sus casa, esto favoreciendo la posibilidad de elegir los materiales y procesos de manufactura libres para poder tener los precios mas bajos posibles.
