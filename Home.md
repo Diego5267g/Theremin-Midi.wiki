@@ -4,4 +4,6 @@ INTEGRANTES:
 * Diego Alejandro Murillo García (Estudiante de Ingeniería Mecatrónica UNAL)
 * Danna Lizeth Sichaca Saganome (Estudiante de Ingeniería Mecatrónica UNAL)
 * Daniel Santiago Arce (Estudiante de Ingeniería Mecatrónica UNAL)
-* Jose Ángel Montaño Ramos (Estudiante de Ingeniería Mecatrónica UNAL)
+* Jose Ángel Montaño Ramos (Estudiante de Ingeniería Mecatrónica UNAL)  
+  
+El Theremín-MIDI es un proyecto pensado para llevar la música a todas las personas siguiendo la ideología DIY para reducir al máximo sus costos y permitiendo que cualquier persona pueda tener uno en sus manos, para que todos puedan ser participes y crear su propia música.
