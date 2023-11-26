@@ -1,0 +1,1 @@
+Este proyecto busca tener el mayor alcance posible, ya que cada persona que tenga internet y pueda ver este github podría ser capaz de tener un Theremín MIDI en su propio hogar.
