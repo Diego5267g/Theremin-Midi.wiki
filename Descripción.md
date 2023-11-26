@@ -1,1 +1,0 @@
-El Theremín-MIDI es un proyecto pensado para llevar la música a todas las personas siguiendo la ideología DIY para reducir al máximo sus costos y permitiendo que cualquier persona pueda tener uno en sus manos, para que todos puedan ser participes y crear su propia música.
