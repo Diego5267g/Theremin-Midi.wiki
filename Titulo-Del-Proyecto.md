@@ -1,3 +1,0 @@
-
-![66771888-0065-4691-bd30-2dc053ff83ce](https://github.com/Diego5267g/Theremin-Midi/assets/144371294/773008c1-4127-4093-9270-c07de2730f37)
-
