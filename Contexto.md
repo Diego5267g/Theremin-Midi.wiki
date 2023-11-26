@@ -8,3 +8,7 @@ El proyecto Theremín MIDI tiene como objetivo crear un Theremín que cualquiera
   
 Alcance:  
   
+Este proyecto busca tener el mayor alcance posible, ya que cada persona que tenga internet y pueda ver este GitHub podría ser capaz de tener un Theremín MIDI en su propio hogar.  
+  
+Cronograma:  
+  
