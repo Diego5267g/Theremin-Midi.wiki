@@ -4,8 +4,6 @@ Esta es la Wiki del Theremín-MIDI lugar donde podrás revisar los siguientes í
 
 * Título del proyecto
 
-* Integrantes
-
 * Descripción y/o Introducción
 
 * Problemática
@@ -29,8 +27,6 @@ Esta es la Wiki del Theremín-MIDI lugar donde podrás revisar los siguientes í
 * Imágenes de evidencias de implementación
 
 * Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
-
-* Simulaciones según haya sido necesario (opcional)
 
 * Diseño de PCB en KiCad:
 
@@ -62,4 +58,15 @@ Esta es la Wiki del Theremín-MIDI lugar donde podrás revisar los siguientes í
 
 * Recomendaciones para trabajos futuros
 
-* Referentes
+* Referentes    
+
+
+   
+   
+  
+  
+INTEGRANTES:  
+* Diego Alejandro Murillo García (Estudiante de Ingeniería Mecatrónica UNAL)
+* Danna Lizeth Sichaca Saganome (Estudiante de Ingeniería Mecatrónica UNAL)
+* Daniel Santiago Arce (Estudiante de Ingeniería Mecatrónica UNAL)
+* Jose Ángel Montaño Ramos (Estudiante de Ingeniería Mecatrónica UNAL)
