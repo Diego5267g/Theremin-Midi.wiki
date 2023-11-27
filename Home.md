@@ -9,5 +9,7 @@ INTEGRANTES:
 Introducción:  
 El Theremín-MIDI es un proyecto pensado para llevar la música a todas las personas siguiendo la ideología DIY para reducir al máximo sus costos y permitiendo que cualquier persona pueda tener uno en sus manos, para que todos puedan ser participes y crear su propia música.  
   
+Poster:
+  
 ![Poster](https://github.com/Diego5267g/Theremin-Midi/assets/144371294/c0b8dfe1-fb95-40cd-abde-59b5bda8f8a4)
 
