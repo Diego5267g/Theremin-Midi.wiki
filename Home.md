@@ -8,6 +8,7 @@ INTEGRANTES:
   
 Introducción:  
 El Theremín-MIDI es un proyecto pensado para llevar la música a todas las personas siguiendo la ideología DIY para reducir al máximo sus costos y permitiendo que cualquier persona pueda tener uno en sus manos, para que todos puedan ser participes y crear su propia música.  
+Este proyecto usa el sistema MIDI para transformar la distancia entre las manos del usuario y los sensores de proximidad, estas son interpretadas por el microprocesador ESP32 y las transforma en señales que con 2 aplicaciones (Ableton live y Hairless MIDI) un PC puede entender y transformar en sonido.
   
 Poster:
   
